@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1797843286,
+ "updated": 1797843587,
  "name": "Stux.Dev Status",
  "status": "partial",
  "monitors": [
@@ -11,19 +11,19 @@
    "url": "https://stux.dev/",
    "status": "down",
    "code": 401,
-   "ms": 225,
-   "checked_at": 1797843281,
+   "ms": 245,
+   "checked_at": 1797843581,
    "last_change": {
     "at": 1797842681,
     "from": "up",
     "to": "down"
    },
    "uptime": {
-    "24h": 71.794,
-    "7d": 83.076,
-    "30d": 93.148,
-    "90d": 98.149,
-    "all": 98.149
+    "24h": 70.0,
+    "7d": 82.653,
+    "30d": 92.996,
+    "90d": 98.108,
+    "all": 98.108
    },
    "avg_ms": {
     "24h": 265,
@@ -33,7 +33,7 @@
     "all": 474
    },
    "totals": {
-    "checks": 2378,
+    "checks": 2379,
     "available": 2334,
     "ms_sum": 1107374,
     "ms_n": 2334,
@@ -51,8 +51,8 @@
    "url": "https://services.stux.dev/",
    "status": "up",
    "code": 200,
-   "ms": 140,
-   "checked_at": 1797843281,
+   "ms": 82,
+   "checked_at": 1797843581,
    "last_change": {
     "at": 1794003318,
     "from": null,
@@ -66,17 +66,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 135,
+    "24h": 134,
     "7d": 150,
     "30d": 155,
     "90d": 170,
     "all": 170
    },
    "totals": {
-    "checks": 1018,
-    "available": 1018,
-    "ms_sum": 173104,
-    "ms_n": 1018,
+    "checks": 1019,
+    "available": 1019,
+    "ms_sum": 173186,
+    "ms_n": 1019,
     "first": 1794003318
    },
    "incident": null
@@ -87,8 +87,8 @@
    "url": "https://global.media.stux.dev/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 104,
-   "checked_at": 1797843281,
+   "ms": 63,
+   "checked_at": 1797843581,
    "last_change": {
     "at": 1790782121,
     "from": null,
@@ -102,17 +102,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 177,
+    "24h": 174,
     "7d": 206,
     "30d": 211,
     "90d": 291,
     "all": 291
    },
    "totals": {
-    "checks": 2378,
-    "available": 2378,
-    "ms_sum": 692702,
-    "ms_n": 2378,
+    "checks": 2379,
+    "available": 2379,
+    "ms_sum": 692765,
+    "ms_n": 2379,
     "first": 1790782121
    },
    "incident": null
@@ -123,19 +123,19 @@
    "url": "https://stuxs.tools/",
    "status": "down",
    "code": 401,
-   "ms": 197,
-   "checked_at": 1797843281,
+   "ms": 211,
+   "checked_at": 1797843581,
    "last_change": {
     "at": 1797842681,
     "from": "up",
     "to": "down"
    },
    "uptime": {
-    "24h": 71.794,
-    "7d": 83.076,
-    "30d": 92.985,
-    "90d": 96.425,
-    "all": 96.425
+    "24h": 70.0,
+    "7d": 82.653,
+    "30d": 92.833,
+    "90d": 96.385,
+    "all": 96.385
    },
    "avg_ms": {
     "24h": 813,
@@ -145,7 +145,7 @@
     "all": 1390
    },
    "totals": {
-    "checks": 2378,
+    "checks": 2379,
     "available": 2293,
     "ms_sum": 3187193,
     "ms_n": 2293,
@@ -163,8 +163,8 @@
    "url": "https://downl.one/api/health.php",
    "status": "up",
    "code": 200,
-   "ms": 1844,
-   "checked_at": 1797843281,
+   "ms": 1846,
+   "checked_at": 1797843581,
    "last_change": {
     "at": 1790947449,
     "from": "down",
@@ -174,21 +174,21 @@
     "24h": 100.0,
     "7d": 100.0,
     "30d": 100.0,
-    "90d": 98.359,
-    "all": 98.359
+    "90d": 98.36,
+    "all": 98.36
    },
    "avg_ms": {
-    "24h": 1785,
+    "24h": 1787,
     "7d": 1935,
     "30d": 1813,
     "90d": 1783,
     "all": 1783
    },
    "totals": {
-    "checks": 2378,
-    "available": 2339,
-    "ms_sum": 4170608,
-    "ms_n": 2339,
+    "checks": 2379,
+    "available": 2340,
+    "ms_sum": 4172454,
+    "ms_n": 2340,
     "first": 1790782121
    },
    "incident": null
@@ -199,8 +199,8 @@
    "url": "https://sm.lol/",
    "status": "up",
    "code": 200,
-   "ms": 211,
-   "checked_at": 1797843281,
+   "ms": 256,
+   "checked_at": 1797843581,
    "last_change": {
     "at": 1793829772,
     "from": "down",
@@ -210,21 +210,21 @@
     "24h": 100.0,
     "7d": 100.0,
     "30d": 100.0,
-    "90d": 93.776,
-    "all": 93.776
+    "90d": 93.778,
+    "all": 93.778
    },
    "avg_ms": {
     "24h": 240,
-    "7d": 266,
+    "7d": 265,
     "30d": 269,
     "90d": 360,
     "all": 360
    },
    "totals": {
-    "checks": 2378,
-    "available": 2230,
-    "ms_sum": 803098,
-    "ms_n": 2230,
+    "checks": 2379,
+    "available": 2231,
+    "ms_sum": 803354,
+    "ms_n": 2231,
     "first": 1790782121
    },
    "incident": null
@@ -235,8 +235,8 @@
    "url": "https://tiny1.servers.uk.stuxedo.net/certificates-ok.txt",
    "status": "up",
    "code": 200,
-   "ms": 553,
-   "checked_at": 1797843281,
+   "ms": 541,
+   "checked_at": 1797843581,
    "last_change": {
     "at": 1792690371,
     "from": "down",
@@ -250,17 +250,17 @@
     "all": 99.957
    },
    "avg_ms": {
-    "24h": 360,
-    "7d": 402,
+    "24h": 365,
+    "7d": 403,
     "30d": 392,
     "90d": 442,
     "all": 442
    },
    "totals": {
-    "checks": 2346,
-    "available": 2345,
-    "ms_sum": 1035533,
-    "ms_n": 2345,
+    "checks": 2347,
+    "available": 2346,
+    "ms_sum": 1036074,
+    "ms_n": 2346,
     "first": 1790943968
    },
    "incident": null
@@ -271,19 +271,19 @@
    "url": "https://labs.stux.dev/",
    "status": "down",
    "code": 401,
-   "ms": 466,
-   "checked_at": 1797843281,
+   "ms": 198,
+   "checked_at": 1797843581,
    "last_change": {
     "at": 1797842681,
     "from": "up",
     "to": "down"
    },
    "uptime": {
-    "24h": 71.794,
-    "7d": 83.076,
-    "30d": 92.985,
-    "90d": 98.065,
-    "all": 98.065
+    "24h": 70.0,
+    "7d": 82.653,
+    "30d": 92.833,
+    "90d": 98.024,
+    "all": 98.024
    },
    "avg_ms": {
     "24h": 684,
@@ -293,7 +293,7 @@
     "all": 1188
    },
    "totals": {
-    "checks": 2378,
+    "checks": 2379,
     "available": 2332,
     "ms_sum": 2770002,
     "ms_n": 2332,
@@ -311,8 +311,8 @@
    "url": "https://autoscroll.stux.dev/",
    "status": "up",
    "code": 200,
-   "ms": 411,
-   "checked_at": 1797843281,
+   "ms": 440,
+   "checked_at": 1797843581,
    "last_change": {
     "at": 1790782121,
     "from": null,
@@ -326,17 +326,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 298,
+    "24h": 301,
     "7d": 355,
-    "30d": 357,
+    "30d": 358,
     "90d": 524,
     "all": 524
    },
    "totals": {
-    "checks": 2378,
-    "available": 2378,
-    "ms_sum": 1247005,
-    "ms_n": 2378,
+    "checks": 2379,
+    "available": 2379,
+    "ms_sum": 1247445,
+    "ms_n": 2379,
     "first": 1790782121
    },
    "incident": null
@@ -347,8 +347,8 @@
    "url": "https://soonpage.stux.dev/",
    "status": "up",
    "code": 200,
-   "ms": 31,
-   "checked_at": 1797843281,
+   "ms": 191,
+   "checked_at": 1797843581,
    "last_change": {
     "at": 1794003319,
     "from": null,
@@ -362,17 +362,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 112,
-    "7d": 129,
+    "24h": 114,
+    "7d": 130,
     "30d": 129,
     "90d": 142,
     "all": 142
    },
    "totals": {
-    "checks": 1018,
-    "available": 1018,
-    "ms_sum": 144903,
-    "ms_n": 1018,
+    "checks": 1019,
+    "available": 1019,
+    "ms_sum": 145094,
+    "ms_n": 1019,
     "first": 1794003319
    },
    "incident": null
@@ -383,8 +383,8 @@
    "url": "https://maintenancepage.stux.dev/",
    "status": "up",
    "code": 200,
-   "ms": 30,
-   "checked_at": 1797843281,
+   "ms": 176,
+   "checked_at": 1797843582,
    "last_change": {
     "at": 1794003319,
     "from": null,
@@ -398,17 +398,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 115,
+    "24h": 116,
     "7d": 127,
     "30d": 133,
     "90d": 148,
     "all": 148
    },
    "totals": {
-    "checks": 1018,
-    "available": 1018,
-    "ms_sum": 151123,
-    "ms_n": 1018,
+    "checks": 1019,
+    "available": 1019,
+    "ms_sum": 151299,
+    "ms_n": 1019,
     "first": 1794003319
    },
    "incident": null
@@ -419,8 +419,8 @@
    "url": "https://servicepage.stux.dev/",
    "status": "up",
    "code": 200,
-   "ms": 33,
-   "checked_at": 1797843282,
+   "ms": 177,
+   "checked_at": 1797843582,
    "last_change": {
     "at": 1794003319,
     "from": null,
@@ -434,17 +434,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 107,
+    "24h": 109,
     "7d": 126,
     "30d": 125,
     "90d": 135,
     "all": 135
    },
    "totals": {
-    "checks": 1018,
-    "available": 1018,
-    "ms_sum": 137563,
-    "ms_n": 1018,
+    "checks": 1019,
+    "available": 1019,
+    "ms_sum": 137740,
+    "ms_n": 1019,
     "first": 1794003319
    },
    "incident": null
@@ -455,8 +455,8 @@
    "url": "https://stuxdev.github.io/",
    "status": "up",
    "code": 200,
-   "ms": 83,
-   "checked_at": 1797843282,
+   "ms": 143,
+   "checked_at": 1797843582,
    "last_change": {
     "at": 1794003319,
     "from": null,
@@ -470,17 +470,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 64,
+    "24h": 66,
     "7d": 91,
     "30d": 91,
     "90d": 92,
     "all": 92
    },
    "totals": {
-    "checks": 1018,
-    "available": 1018,
-    "ms_sum": 93767,
-    "ms_n": 1018,
+    "checks": 1019,
+    "available": 1019,
+    "ms_sum": 93910,
+    "ms_n": 1019,
     "first": 1794003319
    },
    "incident": null
@@ -488,7 +488,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 39,
-  "every": 2058
+  "checks": 40,
+  "every": 2013
  }
 }
