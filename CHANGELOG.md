@@ -5,6 +5,12 @@ order: Added, Changed, Fixed, Removed, Security, Deprecated.
 
 Since v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used Semantic Versioning.
 
+## v26.12.22
+
+### Fixed
+
+- The README footer called Stux.Group a "Brand of Companies"; it's the Stux.Group brand of businesses.
+
 ## v26.11.21
 
 ### Fixed
